@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Manrope', 'Helvetica Neue', Arial, sans-serif;
+  color: #f1f0e8;
+  background: #0b0e0d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  --ink: #0b0e0d;
+  --ink-raised: #121614;
+  --panel: #171c19;
+  --text: #f1f0e8;
+  --muted: #9ca39b;
+  --muted-dim: #69716a;
+  --line: rgba(231, 239, 229, 0.14);
+  --line-strong: rgba(231, 239, 229, 0.25);
+  --accent: #d3fa72;
+  --accent-dark: #b9e25a;
+  --mono: 'DM Mono', 'SFMono-Regular', Consolas, monospace;
+  --page-width: 1440px;
+  --page-gutter: clamp(22px, 6.25vw, 100px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 80% 6%, rgba(96, 117, 87, 0.1), transparent 30%),
+    var(--ink);
+}
+
+body,
+button,
+a {
+  font-family: 'Manrope', 'Helvetica Neue', Arial, sans-serif;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  color: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  color: var(--ink);
+  background: var(--accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
